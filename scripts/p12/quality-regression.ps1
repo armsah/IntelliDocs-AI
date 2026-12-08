@@ -8,7 +8,7 @@ Push-Location $repoRoot
 
 try {
     Write-Host ""
-    Write-Host "=== P12 QUALITY REGRESSION ==="
+    Write-Host "=== QUALITY REGRESSION ==="
 
     Write-Host ""
     Write-Host "=== .NET TESTS ==="
@@ -36,7 +36,7 @@ try {
     }
 
     Write-Host ""
-    Write-Host "P12 quality regression: PASS"
+    Write-Host "Quality regression: PASS"
 }
 finally {
     Pop-Location

@@ -8,7 +8,7 @@ Push-Location $repoRoot
 
 try {
     Write-Host ""
-    Write-Host "=== P12 FINAL VERIFICATION ==="
+    Write-Host "=== REPOSITORY VERIFICATION ==="
 
     Write-Host ""
     Write-Host "=== BUILD ==="
@@ -69,7 +69,7 @@ try {
     }
 
     Write-Host ""
-    Write-Host "P12 final verification: PASS"
+    Write-Host "Repository verification: PASS"
 }
 finally {
     Pop-Location

@@ -90,7 +90,7 @@ var options =
         documentTypes)
     {
         Description =
-            "IntelliDocs AI P6 synthetic five-document-type classifier"
+            "IntelliDocs AI classifier for five document types"
     };
 
 Console.WriteLine(
@@ -135,7 +135,7 @@ var evidence = new
         holdoutDocumentsUsedForTraining = 0
     },
     note =
-        "Synthetic P6 integration evidence; not representative production-quality model evaluation."
+        "Evaluation uses synthetic documents and does not establish production model accuracy."
 };
 
 var evidenceDirectory =

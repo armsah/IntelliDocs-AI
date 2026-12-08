@@ -17,7 +17,7 @@ if ($Concurrency -lt 1) {
 
 $target = $BaseUrl.TrimEnd("/") + "/" + $Endpoint.TrimStart("/")
 
-Write-Host "IntelliDocs P12 load test"
+Write-Host "IntelliDocs API load test"
 Write-Host "Target      : $target"
 Write-Host "Requests    : $Requests"
 Write-Host "Concurrency : $Concurrency"
