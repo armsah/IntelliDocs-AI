@@ -29,3 +29,4 @@ documentTypes:
   deliveryNote:
     mandatoryFieldAutoApproveThreshold: 0.90
     mandatoryFieldReviewThreshold: 0.70
+```

@@ -1,7 +1,6 @@
 # ADR-002: Azure AI Document Intelligence Strategy
 
 - Status: Accepted
-- Phase: P0
 
 ## Context
 

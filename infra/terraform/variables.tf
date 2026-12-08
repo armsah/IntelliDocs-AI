@@ -1,5 +1,5 @@
 variable "project_name" {
-  description = "Short project identifier used in Azure resource names."
+  description = "Project identifier for Azure resource names."
   type        = string
   default     = "intellidocs"
 }
@@ -17,13 +17,13 @@ variable "location" {
 }
 
 variable "postgresql_administrator_login" {
-  description = "Administrator login for Azure Database for PostgreSQL Flexible Server."
+  description = "PostgreSQL administrator login."
   type        = string
   default     = "intellidocsadmin"
 }
 
 variable "postgresql_administrator_password" {
-  description = "Administrator password for Azure Database for PostgreSQL Flexible Server."
+  description = "PostgreSQL administrator password."
   type        = string
   sensitive   = true
 
@@ -34,13 +34,13 @@ variable "postgresql_administrator_password" {
 }
 
 variable "postgresql_sku_name" {
-  description = "Azure Database for PostgreSQL Flexible Server compute SKU."
+  description = "PostgreSQL compute SKU."
   type        = string
   default     = "B_Standard_B1ms"
 }
 
 variable "postgresql_storage_mb" {
-  description = "Storage allocated to PostgreSQL Flexible Server."
+  description = "PostgreSQL storage allocation."
   type        = number
   default     = 32768
 }
@@ -52,13 +52,13 @@ variable "tags" {
 }
 
 variable "postgresql_location" {
-  description = "Azure region for PostgreSQL Flexible Server. May differ from the primary region when subscription restrictions apply."
+  description = "PostgreSQL region. May differ from the primary region due to subscription restrictions."
   type        = string
   default     = "westeurope"
 }
 
 variable "postgresql_zone" {
-  description = "Availability zone used by PostgreSQL Flexible Server."
+  description = "PostgreSQL availability zone."
   type        = string
   default     = "3"
 }
@@ -70,25 +70,25 @@ variable "deploy_application_container_apps" {
 }
 
 variable "api_container_image" {
-  description = "OCI image reference for the IntelliDocs API."
+  description = "API container image reference."
   type        = string
   default     = "mcr.microsoft.com/dotnet/samples:aspnetapp"
 }
 
 variable "review_portal_container_image" {
-  description = "OCI image reference for the IntelliDocs human-review portal."
+  description = "Review portal container image reference."
   type        = string
   default     = "mcr.microsoft.com/dotnet/samples:aspnetapp"
 }
 
 variable "worker_container_image" {
-  description = "OCI image reference for the IntelliDocs document-processing Worker."
+  description = "Worker container image reference."
   type        = string
   default     = "mcr.microsoft.com/dotnet/samples:aspnetapp"
 }
 
 variable "postgresql_connection_string_key_vault_secret_id" {
-  description = "Versionless Key Vault secret ID containing the PostgreSQL application connection string. Required when application Container Apps are deployed."
+  description = "Versionless Key Vault secret ID for the PostgreSQL connection string. Required for application deployment."
   type        = string
   default     = ""
 
@@ -103,19 +103,19 @@ variable "postgresql_connection_string_key_vault_secret_id" {
 }
 
 variable "virtual_network_address_space" {
-  description = "Address space for the IntelliDocs virtual network."
+  description = "Virtual network address space."
   type        = string
   default     = "10.40.0.0/16"
 }
 
 variable "container_apps_subnet_address_prefix" {
-  description = "Dedicated subnet used by the Azure Container Apps environment."
+  description = "Container Apps infrastructure subnet."
   type        = string
   default     = "10.40.0.0/23"
 }
 
 variable "private_endpoints_subnet_address_prefix" {
-  description = "Dedicated subnet used by Azure Private Endpoints."
+  description = "Private Endpoint subnet."
   type        = string
   default     = "10.40.2.0/24"
 }

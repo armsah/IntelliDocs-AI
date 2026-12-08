@@ -48,3 +48,4 @@ flowchart TB
     API --> Monitor
     Worker --> Monitor
     Portal --> Monitor
+```

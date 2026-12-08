@@ -1,6 +1,6 @@
 # Data Retention Policy
 
-This document defines the initial development and portfolio retention policy.
+This document defines the retention policy for the development environment.
 
 Production retention must ultimately be aligned with legal, contractual, privacy, and enterprise records-management requirements.
 
@@ -33,7 +33,7 @@ Audit records capture significant state changes and reviewer actions.
 
 Target:
 
-- minimum 365 days for the portfolio environment.
+- minimum 365 days for the development environment.
 
 Production policy should be configurable according to enterprise compliance requirements.
 

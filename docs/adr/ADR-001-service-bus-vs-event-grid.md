@@ -1,7 +1,6 @@
 # ADR-001: Service Bus vs Event Grid Responsibility
 
 - Status: Accepted
-- Phase: P0
 
 ## Context
 

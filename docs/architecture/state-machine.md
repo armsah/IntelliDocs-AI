@@ -34,3 +34,4 @@ stateDiagram-v2
 
     Completed --> [*]
     Rejected --> [*]
+```

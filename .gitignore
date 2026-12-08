@@ -13,9 +13,12 @@ obj/
 *.tfstate
 *.tfstate.*
 *.tfplan
+*.tfvars
+!*.tfvars.example
 crash.log
+crash.*.log
 
-# Environment / secrets
+# Local configuration and secrets
 .env
 .env.*
 !.env.example
@@ -27,25 +30,12 @@ __pycache__/
 .venv/
 venv/
 
-# Tests / generated artifacts
+# Tests and generated artifacts
 TestResults/
 coverage/
 artifacts/
-
-# OS
-.DS_Store
-Thumbs.db
-
 tmp/
 
-# Terraform local state and secrets
-**/.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-!*.tfvars.example
-crash.log
-crash.*.log
-
-# Terraform saved plans
-*.tfplan
+# Operating system
+.DS_Store
+Thumbs.db

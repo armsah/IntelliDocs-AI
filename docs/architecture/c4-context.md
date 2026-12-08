@@ -13,3 +13,4 @@ flowchart LR
     Reviewer -->|Reviews uncertain extractions| System
     Admin -->|Configures policies and monitors processing| System
     System -->|Publishes approved structured data| Downstream
+```

@@ -1,4 +1,4 @@
-# IntelliDocs AI — Product Brief
+# IntelliDocs AI - Product Brief
 
 ## Purpose
 
@@ -6,7 +6,7 @@ IntelliDocs AI is an enterprise Intelligent Document Processing platform built o
 
 The platform receives business documents from customers and suppliers, classifies them, extracts structured information, validates business rules, routes uncertain cases to human reviewers, and publishes approved data to downstream systems.
 
-The project demonstrates production-oriented AI engineering rather than custom model research.
+The focus is reliable document processing using managed AI services rather than custom model development.
 
 ## Primary Users
 
@@ -18,7 +18,7 @@ The project demonstrates production-oriented AI engineering rather than custom m
 
 ## Initial Document Types
 
-The initial portfolio scope supports:
+The platform targets the following document types:
 
 1. Invoice
 2. Purchase Order
@@ -83,15 +83,3 @@ Unknown documents are routed to manual classification.
 - OpenTelemetry
 - Terraform
 - GitHub Actions with OIDC
-
-## P0 Exit Criterion
-
-P0 is complete when a technical reviewer can understand:
-
-- what IntelliDocs AI does;
-- which documents are supported;
-- how processing flows through the platform;
-- how confidence and human review work;
-- how document state is persisted;
-- which non-functional targets apply;
-- why Service Bus and Event Grid have separate responsibilities.

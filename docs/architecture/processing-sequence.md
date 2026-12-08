@@ -41,3 +41,4 @@ sequenceDiagram
         Worker->>Downstream: Publish approved data
         Worker->>DB: Mark Completed
     end
+```
