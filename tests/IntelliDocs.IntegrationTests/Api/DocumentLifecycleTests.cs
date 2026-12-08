@@ -87,7 +87,7 @@ public sealed class DocumentLifecycleTests
         using var documentContent =
             new ByteArrayContent(
                 Encoding.UTF8.GetBytes(
-                    "IntelliDocs P1 integration document"));
+                    "IntelliDocs lifecycle integration document"));
 
         documentContent.Headers.ContentType =
             new System.Net.Http.Headers.MediaTypeHeaderValue(
@@ -102,7 +102,7 @@ public sealed class DocumentLifecycleTests
         form.Add(
             documentContent,
             "file",
-            "invoice-p1.pdf");
+            "invoice-lifecycle.pdf");
 
         var uploadResponse =
             await client.PostAsync(
@@ -127,7 +127,7 @@ public sealed class DocumentLifecycleTests
             "tenant-integration",
             uploaded.TenantId);
         Assert.Equal(
-            "invoice-p1.pdf",
+            "invoice-lifecycle.pdf",
             uploaded.OriginalFileName);
         Assert.Equal(64, uploaded.Sha256.Length);
 
@@ -221,7 +221,7 @@ public sealed class DocumentLifecycleTests
 
         var bytes =
             Encoding.UTF8.GetBytes(
-                "IntelliDocs P2 blob integration document");
+                "IntelliDocs blob storage integration document");
 
         using var documentContent =
             new ByteArrayContent(bytes);
@@ -240,7 +240,7 @@ public sealed class DocumentLifecycleTests
         form.Add(
             documentContent,
             "file",
-            "invoice-p2.pdf");
+            "invoice-storage.pdf");
 
         var uploadResponse =
             await client.PostAsync(
@@ -276,7 +276,7 @@ public sealed class DocumentLifecycleTests
         var blobName =
             $"tenant-blob/" +
             $"{uploaded.DocumentId:N}/" +
-            "invoice-p2.pdf";
+            "invoice-storage.pdf";
 
         var blob =
             container.GetBlobClient(blobName);
@@ -344,7 +344,7 @@ public sealed class DocumentLifecycleTests
 
         var bytes =
             Encoding.UTF8.GetBytes(
-                "IntelliDocs P2 duplicate document");
+                "IntelliDocs duplicate document");
 
         using var firstResponse =
             await UploadDocumentAsync(
@@ -444,7 +444,7 @@ public sealed class DocumentLifecycleTests
 
         var bytes =
             Encoding.UTF8.GetBytes(
-                "IntelliDocs P2 shared tenant document");
+                "IntelliDocs shared tenant document");
 
         using var firstResponse =
             await UploadDocumentAsync(
@@ -539,7 +539,7 @@ public sealed class DocumentLifecycleTests
 
         var bytes =
             Encoding.UTF8.GetBytes(
-                "IntelliDocs P2 concurrent duplicate");
+                "IntelliDocs concurrent duplicate");
 
         var firstTask =
             UploadDocumentAsync(
@@ -637,7 +637,7 @@ public sealed class DocumentLifecycleTests
 
         var bytes =
             Encoding.UTF8.GetBytes(
-                "IntelliDocs P5 queue integration document");
+                "IntelliDocs queue integration document");
 
         using var response =
             await UploadDocumentAsync(

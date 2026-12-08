@@ -74,7 +74,7 @@ public sealed class Worker : BackgroundService
         catch (OperationCanceledException)
             when (stoppingToken.IsCancellationRequested)
         {
-            // Normal host shutdown.
+            // Expected cancellation during host shutdown.
         }
     }
 
